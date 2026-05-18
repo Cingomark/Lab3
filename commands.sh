@@ -1,3 +1,4 @@
+## ------------------------------------------ MAIN ------------------------------------------
 ## Main - Introduction Sequence - 1
 git commit
 git commit
@@ -83,6 +84,7 @@ git checkout two
 git cherry-pick C5 C4 C3 C2
 git branch -f three C2
 
+## ------------------------------------------ Remote ------------------------------------------
 ## Remote - Push & Pull -- Git Remotes! - 1
 git clone
 
